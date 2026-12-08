@@ -1,0 +1,13 @@
+﻿.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.vscode/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
